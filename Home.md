@@ -1,3 +1,5 @@
 Welcome to the ZOOMLang wiki!
 
-please see: www.ZOOMLang.wikispaces.com
+ZOOMLang means Zenith Object-Oriented Meta Language.
+
+For bigger vision on present and future projects please see: www.ZOOMLang.wikispaces.com
